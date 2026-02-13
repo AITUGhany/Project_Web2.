@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Edit post</title>
+  <link rel="stylesheet" href="/style/blog.css">
+</head>
+<body>
+  <header class="navbar"><div class="wrap" id="navbar"></div></header>
+
+  <main class="container">
+    <section class="panel">
+      <h2 style="margin:0;">Edit post</h2>
+      <div class="small-muted">Title, content, tags, optional image.</div>
+      <div class="hr"></div>
+
+      <div id="msg" class="error" style="display:none;"></div>
+
+      <label class="small-muted">Title</label>
+      <input id="title" class="input" placeholder="Your title...">
+
+      <div style="height:10px;"></div>
+
+      <label class="small-muted">Content</label>
+      <textarea id="content" class="input" placeholder="Write your post..."></textarea>
+
+      <div style="height:10px;"></div>
+
+      <label class="small-muted">Tags (comma separated)</label>
+      <input id="tags" class="input" placeholder="e.g. web, mongodb, study">
+
+      <div style="height:10px;"></div>
+
+      <label class="small-muted">Image (optional)</label>
+      <input id="image" class="input" type="file" accept="image/*">
+
+      <div class="row" style="justify-content:flex-end; margin-top:14px;">
+        <button id="publishBtn" class="btn">Save</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/editor.page.js"></script>
+</body>
+</html>

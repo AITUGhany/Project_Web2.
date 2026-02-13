@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin</title>
+  <link rel="stylesheet" href="/style/blog.css">
+</head>
+<body>
+  <header class="navbar"><div class="wrap" id="navbar"></div></header>
+
+  <main class="container">
+    <section class="panel">
+      <h2 style="margin:0;">Admin panel</h2>
+      <div class="small-muted">Users + roles + delete users, delete any posts.</div>
+      <div class="hr"></div>
+
+      <div id="msg" class="error" style="display:none;"></div>
+
+      <h3 style="margin:0;">Users</h3>
+      <div style="height:8px;"></div>
+      <table class="table" id="usersTable">
+        <thead>
+          <tr>
+            <th>User</th><th>Email</th><th>Role</th><th>Created</th><th>Actions</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+      <div class="hr"></div>
+
+      <h3 style="margin:0;">Posts</h3>
+      <div class="small-muted">Quick delete (admin override).</div>
+      <div style="height:8px;"></div>
+
+      <div class="row">
+        <input id="postsSearch" class="input" placeholder="Search posts..." style="flex:1; min-width:220px;">
+        <button id="postsSearchBtn" class="btn small">Search</button>
+      </div>
+
+      <div style="height:10px;"></div>
+
+      <table class="table" id="postsTable">
+        <thead>
+          <tr>
+            <th>Title</th><th>Author</th><th>Date</th><th>❤</th><th>💬</th><th>Actions</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+    </section>
+  </main>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/admin.page.js"></script>
+</body>
+</html>

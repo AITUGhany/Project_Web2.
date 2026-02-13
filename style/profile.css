@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Popins", sans-serif;
+}
+body{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    background: url(/img/3.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.wrapper{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    width: 420px;
+    background: purple;
+    color: #fff;
+    border: 2px solid rgb(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+.img-profile img{
+    width: 40vh;
+}
+
+.biggining {
+    width: 100%;
+    background: white;
+    height: 4vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.home a{
+    color: #000000;
+    text-decoration: none;
+    font-weight: 600;
+}
+.home a:hover{
+    text-decoration: underline;
+
+}
+.navig{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+    border-radius: 8px;
+    height: 3vh;
+    width: 8vh;
+}
+.navig a{
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+}

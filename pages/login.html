@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <link rel="stylesheet" href="/style/blog.css">
+</head>
+<body>
+  <header class="navbar"><div class="wrap" id="navbar"></div></header>
+
+  <main class="container">
+    <section class="panel" style="max-width:520px; margin:0 auto;">
+      <h2 style="margin:0;">Login</h2>
+      <div class="small-muted">Use your email + password.</div>
+      <div class="hr"></div>
+
+      <div id="msg" class="error" style="display:none;"></div>
+
+      <label class="small-muted">Email</label>
+      <input id="email" class="input" type="email" placeholder="you@example.com">
+
+      <div style="height:10px;"></div>
+
+      <label class="small-muted">Password</label>
+      <input id="password" class="input" type="password" placeholder="••••••••">
+
+      <div class="row" style="justify-content:space-between; margin-top:12px;">
+        <a class="small-muted" href="/pages/regis.html">No account? Register</a>
+        <button id="loginBtn" class="btn">Login</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/login.page.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blog — Post</title>
+  <link rel="stylesheet" href="/style/blog.css">
+</head>
+<body>
+  <header class="navbar"><div class="wrap" id="navbar"></div></header>
+
+  <main class="container">
+    <section class="panel">
+      <a href="/pages/posts.html" class="small-muted">← Back to feed</a>
+      <div class="hr"></div>
+
+      <div id="msg" class="error" style="display:none;"></div>
+
+      <div id="postBox"></div>
+
+      <div class="hr"></div>
+
+      <div class="row" style="justify-content:space-between;">
+        <h3 style="margin:0;">Comments</h3>
+        <button id="likeBtn" class="btn small">❤ Like</button>
+      </div>
+
+      <div id="commentsBox" class="grid"></div>
+
+      <div class="hr"></div>
+
+      <div id="commentFormBox">
+        <h4 style="margin:0 0 10px 0;">Add a comment</h4>
+        <textarea id="commentText" class="input" placeholder="Write your comment..."></textarea>
+        <div class="row" style="justify-content:flex-end; margin-top:10px;">
+          <button id="sendCommentBtn" class="btn">Send</button>
+        </div>
+        <div id="formHint" class="small-muted"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/post.page.js"></script>
+</body>
+</html>

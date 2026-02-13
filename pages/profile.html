@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profile</title>
+  <link rel="stylesheet" href="/style/blog.css">
+</head>
+<body>
+  <header class="navbar"><div class="wrap" id="navbar"></div></header>
+
+  <main class="container">
+    <section class="panel" style="max-width:720px; margin:0 auto;">
+      <h2 style="margin:0;">Profile</h2>
+      <div class="small-muted">Update username or password.</div>
+      <div class="hr"></div>
+
+      <div id="msg" class="error" style="display:none;"></div>
+      <div id="ok" class="success" style="display:none;"></div>
+
+      <div class="row" style="align-items:flex-start;">
+        <img src="/img/user.png" alt="profile" style="width:84px; height:84px; border-radius:18px; border:1px solid var(--line);">
+        <div style="flex:1">
+          <div id="meBox" class="small-muted"></div>
+          <div style="height:12px;"></div>
+
+          <label class="small-muted">Username</label>
+          <input id="username" class="input">
+
+          <div style="height:10px;"></div>
+
+          <label class="small-muted">New password (optional)</label>
+          <input id="password" class="input" type="password" placeholder="••••••••">
+
+          <div class="row" style="justify-content:flex-end; margin-top:12px;">
+            <button id="saveBtn" class="btn">Save</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/profile.page.js"></script>
+</body>
+</html>

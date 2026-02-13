@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blog — Posts</title>
+  <link rel="stylesheet" href="/style/blog.css">
+</head>
+<body>
+  <header class="navbar"><div class="wrap" id="navbar"></div></header>
+
+  <main class="container">
+    <section class="panel">
+      <div class="row" style="justify-content:space-between;">
+        <div>
+          <h2 style="margin:0">Posts feed</h2>
+          <div class="small-muted">Search by title, filter by tag, load more.</div>
+        </div>
+        <a class="btn" href="/pages/create-post.html">+ New post</a>
+      </div>
+
+      <div class="hr"></div>
+
+      <div class="row">
+        <input id="searchInput" class="input" placeholder="Search by title..." style="flex:1; min-width:220px;">
+        <select id="tagSelect" class="input" style="width:220px;">
+          <option value="">All tags</option>
+        </select>
+        <button id="searchBtn" class="btn small">Search</button>
+      </div>
+
+      <div id="msg" class="error" style="display:none;"></div>
+
+      <div class="hr"></div>
+
+      <div id="postsGrid" class="grid posts"></div>
+
+      <div class="row" style="justify-content:center; margin-top:14px;">
+        <button id="loadMoreBtn" class="btn">Load more</button>
+      </div>
+    </section>
+
+    <div class="footer">MongoDB + Express + Vanilla JS</div>
+  </main>
+
+  <script src="/js/config.js"></script>
+  <script src="/js/posts.page.js"></script>
+</body>
+</html>
